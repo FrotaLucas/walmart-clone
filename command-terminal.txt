@@ -1,0 +1,10 @@
+1 criar aplicativo next
+npx create-next-app@latest walmart-clone
+ou
+npx create-next-app@latest .
+
+2 instalar shadcn
+npx shadcn@latest init
+
+3 adicionar components do shadcn
+npx shadcn@latest add button card input
